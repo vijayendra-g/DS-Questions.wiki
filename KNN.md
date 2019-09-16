@@ -14,7 +14,7 @@ Ans: All of the above
 * Dimensionality Reduction
 * Feature selection
 
-1. 1. 1. A) 1
-1. 1. 1. B) 2
-1. 1. 1. C) 1 and 2
-1. 1. 1. D) None of these
+1. 1
+1. 2
+1. 1 and 2
+1. None of these
