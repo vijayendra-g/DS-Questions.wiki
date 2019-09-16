@@ -1,4 +1,7 @@
 * Take a quick glance here  https://www.analyticsvidhya.com/blog/2017/09/30-questions-test-k-nearest-neighbors-algorithm/
+* check these awesome videos:
+    https://www.youtube.com/playlist?list=PLBv09BD7ez_68OwSB97WXyIOvvI5nqi-3
+
 * k-NN is a memory-based approach is that the classifier immediately adapts as we collect new training data.
 * The computational complexity for classifying new samples grows linearly with the number of samples in the training dataset in the worst-case scenario.
 * We can choose optimal value of k with the help of cross validation
