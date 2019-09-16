@@ -1,5 +1,7 @@
-Take a quick glance here 
-https://www.analyticsvidhya.com/blog/2017/09/30-questions-test-k-nearest-neighbors-algorithm/
+* Take a quick glance here  https://www.analyticsvidhya.com/blog/2017/09/30-questions-test-k-nearest-neighbors-algorithm/
+
+* k-NN is a memory-based approach is that the classifier immediately adapts as we collect new training data.
+* The computational complexity for classifying new samples grows linearly with the number of samples in the training dataset in the worst-case scenario.
 
 
 1) Which of the following statement is true about k-NN algorithm?
